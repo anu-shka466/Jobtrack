@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap');
+
+:root {
+  /* Paper ledger palette — flat, one accent, no gradients */
+  --color-bg: #F2F0E9;
+  --color-card: #FFFFFF;
+  --color-primary: #2F5D50;
+  --color-primary-dark: #22423A;
+  --color-primary-light: #E7EFEC;
+  --color-text: #1B1B18;
+  --color-text-secondary: #6B6759;
+  --color-border: #DDD8C8;
+  --color-success: #2F5D50;
+  --color-success-bg: #E7EFEC;
+  --color-warning: #B8842E;
+  --color-warning-bg: #F6EDDD;
+  --color-danger: #AE4432;
+  --color-danger-bg: #F5E4DF;
+  --color-info: #2F5D50;
+  --color-info-bg: #E7EFEC;
+
+  --font-display: 'Space Grotesk', sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'IBM Plex Mono', 'Courier New', monospace;
+
+  /* Flat by default — hairline borders do the work shadows used to */
+  --shadow-sm: none;
+  --shadow-md: 0 2px 6px rgba(27, 27, 24, 0.05);
+  --shadow-lg: 0 8px 24px rgba(27, 27, 24, 0.14);
+
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, p {
+  margin: 0;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+input, select {
+  font-family: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+  border-radius: 8px;
+}
+
+/* Visible keyboard focus state used across the app */
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
